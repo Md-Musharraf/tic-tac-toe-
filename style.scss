@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(255, 162, 181);
+}
+.container {
+  height: 100%;
+  width: 100%;
+  margin: auto;
+}
+.msg {
+  font-size: 2rem;
+  padding: 2rem;
+  color: rgb(0, 0, 0);
+  visibility: hidden;
+}
+main {
+  padding: 2rem;
+  border-radius: 0.5rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "a b c"
+    "d e f"
+    "g h i";
+}
+button {
+  height: 100px;
+  width: 100px;
+  border-radius: 1rem;
+  border: none;
+  background-color: rgb(255, 67, 115);
+  color: rgb(212, 255, 0);
+  font-size: 4rem;
+  -webkit-box-shadow: -1px -1px 7px 1px rgba(0, 0, 0, 0.94);
+  box-shadow: -1px -1px 7px 1px rgba(0, 0, 0, 0.94);
+}
+.btn {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+.new,
+.restart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  font-size: 1.5rem;
+  padding: 1rem;
+  background-color: #ff004d;
+  color: rgb(255, 184, 184);
+  border-radius: 1rem;
+  border: 2px solid black;
+}
+.btn1 {
+  grid-area: a;
+}
+.btn2 {
+  grid-area: b;
+}
+.btn3 {
+  grid-area: c;
+}
+.btn4 {
+  grid-area: d;
+}
+.btn5 {
+  grid-area: e;
+}
+.btn6 {
+  grid-area: f;
+}
+.btn7 {
+  grid-area: g;
+}
+.btn8 {
+  grid-area: h;
+}
+.btn9 {
+  grid-area: i;
+}
